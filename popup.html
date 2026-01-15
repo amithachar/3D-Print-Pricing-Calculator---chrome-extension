@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>3D Print Cost</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+
+  <h2>3D Print Cost</h2>
+
+  <label>Filament Type</label>
+  <select id="filament">
+    <option value="pla">PLA</option>
+    <option value="petg">PETG</option>
+    <option value="abs">ABS</option>
+    <option value="tpu">TPU</option>
+  </select>
+
+  <label>Filament Length (meters)</label>
+  <input type="number" id="length" placeholder="e.g. 15">
+
+  <label>Filament Price (₹ per kg)</label>
+  <input type="number" id="price" placeholder="e.g. 1200">
+
+  <label>Printer</label>
+  <select id="printer">
+    <option value="ender3">Ender 3</option>
+    <option value="prusa">Prusa MK3</option>
+    <option value="bambu">Bambu X1</option>
+    <option value="custom">Custom</option>
+  </select>
+
+  <label>Custom Power (Watts)</label>
+  <input type="number" id="customWatts" placeholder="Only if Custom">
+
+  <label>Print Time (Hours)</label>
+  <input type="number" id="hours" placeholder="e.g. 3.5">
+
+  <label>Electricity Cost (₹ per kWh)</label>
+  <input type="number" id="unitCost" placeholder="e.g. 8">
+
+  <label>Waste / Failure (%)</label>
+  <input type="number" id="waste" value="10">
+
+  <label>Profit Margin (%)</label>
+  <input type="number" id="margin" value="20">
+
+  <button id="calc">Calculate</button>
+
+  <div id="result"></div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
